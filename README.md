@@ -1,1 +1,1 @@
-### Thingking-Machine (depsekr)
+### Criticizing-Machine (depsekr)
